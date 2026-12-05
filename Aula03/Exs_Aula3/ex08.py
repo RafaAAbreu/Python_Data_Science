@@ -5,14 +5,17 @@ qtd_total = 0
 ticket_medio = 0
 
 def calcular_faturamento(qtd_produto, preco):
-    faturamento = qtd_produto * preco
-    return faturamento
+    global faturamento_total
+    faturamento_total = qtd_produto * preco
+    return faturamento_total
 
 def calcular_quantidade(qtd_produto, preco):
+    global qtd_total
     qtd_total += qtd_produto
     return qtd_total
 
 def calcular_ticket_medio(qtd_produto, preco):
+    global ticket_medio
     ticket_medio = preco / qtd_produto
     return ticket_medio
 
